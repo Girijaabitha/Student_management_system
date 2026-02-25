@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block title %} Student Management System | View Page {% endblock title %}
+
+{% block content %}
+<table class="table mt-5 table-striped">
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>age</th>
+            <th>dept</th>
+            <th>grade</th>
+            <th>phone</th>
+        </tr>
+    </thead>
+    <tbody>
+        
+        {% for i in std %}
+        <tr>
+        <td>{{i.name}}</td>
+        <td>{{i.age}}</td>
+        <td>{{i.dept}}</td>
+        <td>{{i.phone}}</td>
+        <td>{{i.grade}}</td>
+        </tr>
+        {% endfor %}
+        
+    </tbody>
+</table>
+
+{% endblock content %}
